@@ -1,0 +1,1080 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keeper × Accor — Next Phase Partnership Proposal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inconsolata:wght@400;500&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --forest:      #1C4A36;
+  --forest-mid:  #2D6E52;
+  --forest-lite: #4A9E78;
+  --forest-pale: #E4F2EB;
+  --gold:        #C9A84C;
+  --gold-pale:   #F7F0DC;
+  --ink:         #0F0F0D;
+  --ink-soft:    #2E2E2A;
+  --ink-mid:     #4A4A45;
+  --paper:       #F6F3ED;
+  --paper-warm:  #EDE8DF;
+  --white:       #FFFFFF;
+  --slate:       #3A4A5C;
+  --sand:        #C9B99A;
+  --border:      rgba(15,15,13,0.08);
+  --border-mid:  rgba(15,15,13,0.13);
+  --accor:       #C8102E;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─── INTERNAL BANNER ────────────────────────────────────────────── */
+.internal-banner {
+  background: var(--forest);
+  padding: 9px 72px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.internal-tag {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .20em; text-transform: uppercase;
+  background: var(--gold);
+  color: var(--forest);
+  padding: 3px 9px;
+  border-radius: 3px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.internal-note {
+  font-family: 'Inconsolata', monospace;
+  font-size: 10.5px; color: rgba(246,243,237,.55);
+  letter-spacing: .04em;
+}
+
+/* ─── COVER ─────────────────────────────────────────────────────── */
+.cover {
+  background: var(--forest);
+  position: relative;
+  overflow: hidden;
+  padding: 56px 72px 52px;
+}
+.cover::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 55% at 90% 10%, rgba(201,168,76,.10) 0%, transparent 55%),
+    radial-gradient(ellipse 40% 50% at 0% 90%,  rgba(74,158,120,.08) 0%, transparent 55%);
+  pointer-events: none;
+}
+.cover::after {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--gold), rgba(201,168,76,.2));
+}
+.cover-ring {
+  position: absolute; border-radius: 50%;
+  border: 1px solid rgba(247,243,237,.05); pointer-events: none;
+}
+.r1 { width: 560px; height: 560px; top: -180px; right: -120px; }
+.r2 { width: 260px; height: 260px; bottom: -60px; left: -40px; }
+
+.cover-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  position: relative; z-index: 1;
+  margin-bottom: 44px;
+}
+.cover-logos {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.cover-logos img { height: 34px; }
+.logo-divider {
+  width: 1px; height: 28px;
+  background: rgba(247,243,237,.18);
+}
+.cover-logo-label {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .14em; text-transform: uppercase;
+  color: rgba(247,243,237,.38);
+}
+.cover-meta {
+  text-align: right;
+}
+.cover-meta-tag {
+  font-family: 'Inconsolata', monospace;
+  font-size: 12px; letter-spacing: .18em; text-transform: uppercase;
+  color: var(--gold); display: block; margin-bottom: 6px;
+}
+.cover-meta-sub {
+  font-family: 'Inconsolata', monospace;
+  font-size: 11px; color: rgba(247,243,237,.55);
+  letter-spacing: .05em;
+}
+
+.cover-inner { position: relative; z-index: 1; }
+.cover-eyebrow {
+  font-family: 'Inconsolata', monospace;
+  font-size: 10px; letter-spacing: .22em; text-transform: uppercase;
+  color: rgba(247,243,237,.38);
+  display: flex; align-items: center; gap: 10px;
+  margin-bottom: 18px;
+}
+.cover-eyebrow::before { content: ''; width: 20px; height: 1px; background: rgba(247,243,237,.28); }
+.cover h1 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(28px, 3.8vw, 44px);
+  font-weight: 600; line-height: 1.1;
+  color: var(--paper); margin-bottom: 20px;
+}
+.cover h1 em { font-style: italic; color: var(--gold); font-weight: 400; }
+.cover-quote {
+  max-width: 100%;
+  padding-left: 16px;
+  border-left: 2px solid var(--gold);
+  margin-bottom: 0;
+}
+.cover-quote p {
+  font-size: 13.5px; font-style: italic;
+  color: rgba(247,243,237,.72); line-height: 1.5;
+  margin-bottom: 6px;
+}
+.cover-quote cite {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .08em;
+  color: rgba(247,243,237,.38); font-style: normal;
+}
+
+/* ─── CREDENTIALS BAND ───────────────────────────────────────────── */
+.cred-band {
+  background: var(--paper-warm);
+  border-bottom: 1px solid var(--border-mid);
+  padding: 14px 72px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.cred-badge {
+  flex-shrink: 0;
+  background: var(--white);
+  border: 1px solid var(--border-mid);
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .10em; text-transform: uppercase;
+  color: var(--forest-mid); white-space: nowrap;
+}
+.cred-text {
+  font-size: 12.5px; color: var(--ink-mid); line-height: 1.55;
+}
+.cred-text strong { color: var(--ink-soft); }
+
+/* ─── COMPLIANCE BAND ────────────────────────────────────────────── */
+.compliance-band {
+  background: var(--forest);
+  border-bottom: 1px solid rgba(255,255,255,.07);
+  padding: 16px 72px 14px;
+}
+.compliance-label {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .18em; text-transform: uppercase;
+  color: rgba(246,243,237,.35);
+  margin-bottom: 10px;
+}
+.compliance-items {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+.compliance-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255,255,255,.05);
+  border: 1px solid rgba(255,255,255,.09);
+  border-radius: 6px;
+  padding: 6px 12px;
+  flex: 1;
+  min-width: 180px;
+}
+.compliance-tag {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--gold);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.compliance-desc {
+  font-size: 11px; color: rgba(246,243,237,.55);
+  line-height: 1.4;
+}
+.compliance-footer {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9.5px; color: rgba(246,243,237,.38);
+  letter-spacing: .04em; font-style: italic;
+}
+
+/* ─── MAIN WRAP ──────────────────────────────────────────────────── */
+.wrap { max-width: 900px; margin: 0 auto; padding: 0 72px; }
+
+/* ─── SECTIONS ───────────────────────────────────────────────────── */
+.section { padding: 52px 0; }
+.section + .section { border-top: 1px solid var(--border); }
+
+.eyebrow {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+  font-weight: 700;
+  color: var(--ink-soft);
+  display: flex; align-items: center; gap: 8px;
+  margin-bottom: 12px;
+}
+.eyebrow::before { content: ''; width: 16px; height: 1.5px; background: currentColor; flex-shrink: 0; }
+.eyebrow.gold { color: var(--gold); }
+.eyebrow.gold::before { background: var(--gold); }
+
+h2.sh {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(20px, 2.4vw, 28px);
+  font-weight: 600; line-height: 1.2;
+  margin-bottom: 6px;
+}
+h2.sh em { font-style: italic; color: var(--forest-mid); font-weight: 400; }
+.sh-rule { width: 32px; height: 2.5px; background: var(--gold); border-radius: 2px; margin: 10px 0 24px; }
+
+/* ─── HERO PANEL ─────────────────────────────────────────────────── */
+.hero-panel {
+  background: var(--forest);
+  border-radius: 14px;
+  padding: 32px 36px;
+  position: relative; overflow: hidden;
+  margin-bottom: 24px;
+}
+.hero-panel::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+}
+.hero-panel::after {
+  content: '3';
+  position: absolute; right: 36px; bottom: -10px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 140px; font-weight: 700; line-height: 1;
+  color: rgba(255,255,255,.04); pointer-events: none;
+}
+.hero-panel h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 19px; font-weight: 600;
+  color: var(--paper); line-height: 1.25;
+  margin-bottom: 12px; max-width: 580px;
+}
+.hero-panel p {
+  font-size: 13.5px; color: rgba(246,243,237,.72);
+  line-height: 1.7; max-width: 620px;
+}
+.hero-panel strong { color: var(--gold); font-weight: 500; }
+
+/* ─── STATS ROW ──────────────────────────────────────────────────── */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  margin-bottom: 6px;
+}
+.stat-card {
+  background: var(--white);
+  border: 1px solid var(--border-mid);
+  border-top: 3px solid var(--forest-lite);
+  border-radius: 10px;
+  padding: 18px 16px 14px;
+  text-align: center;
+}
+.stat-num {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 26px; font-weight: 700;
+  color: var(--forest); line-height: 1; margin-bottom: 5px;
+}
+.stat-label {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .12em; text-transform: uppercase;
+  color: var(--ink-mid); line-height: 1.4;
+}
+.stats-footnote {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; color: var(--ink-mid);
+  letter-spacing: .05em; text-align: right;
+  margin-bottom: 0;
+}
+
+.upload-option {
+  padding: 11px 14px;
+  border-radius: 7px;
+  background: var(--forest-pale);
+  border: 1px solid rgba(28,74,54,.12);
+  margin-bottom: 8px;
+  font-size: 12.5px; color: var(--ink-mid); line-height: 1.6;
+}
+.upload-option:last-child { margin-bottom: 0; }
+.upload-option-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .06em;
+  color: var(--forest-mid);
+  margin-bottom: 5px;
+}
+
+/* ─── OFFER PANEL ────────────────────────────────────────────────── */
+.offer-panel {
+  background: var(--gold-pale);
+  border: 1px solid rgba(201,168,76,.3);
+  border-left: 4px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+}
+.offer-panel p {
+  font-size: 14px; color: var(--ink-soft); line-height: 1.7;
+}
+.offer-panel strong { color: var(--ink); }
+
+/* ─── PILOT GRID ─────────────────────────────────────────────────── */
+.pilot-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.pilot-card {
+  background: var(--white);
+  border: 1px solid var(--border-mid);
+  border-radius: 12px;
+  padding: 22px 24px;
+  position: relative;
+}
+.pilot-card::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  border-radius: 12px 12px 0 0;
+  background: var(--forest-lite);
+}
+.pilot-num {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 28px; font-weight: 700;
+  color: var(--forest-lite);
+  line-height: 1; margin-bottom: 4px;
+}
+.pilot-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px; font-weight: 600;
+  color: var(--ink-soft); margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--border);
+}
+.pilot-body {
+  font-size: 12.5px; color: var(--ink-mid); line-height: 1.6;
+}
+.pilot-body strong { color: var(--ink-soft); }
+
+/* ─── WHAT WE LEARNED ────────────────────────────────────────────── */
+.learned-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.learned-card {
+  background: var(--forest-pale);
+  border: 1px solid rgba(28,74,54,.12);
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+.learned-head {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.5px; font-weight: 600;
+  color: var(--forest); margin-bottom: 7px;
+  display: flex; align-items: center; gap: 8px;
+}
+.learned-icon { font-size: 15px; }
+.learned-body {
+  font-size: 12.5px; color: var(--ink-mid); line-height: 1.6;
+}
+
+/* ─── WHAT WE NEED GRID ──────────────────────────────────────────── */
+.needs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+.need-card {
+  background: var(--white);
+  border: 1px solid var(--border-mid);
+  border-radius: 12px;
+  padding: 22px 24px;
+}
+.need-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px; font-weight: 600;
+  color: var(--ink); margin-bottom: 8px;
+}
+.need-body {
+  font-size: 13px; color: var(--ink-mid); line-height: 1.65;
+}
+.need-body strong { color: var(--forest-mid); font-weight: 600; }
+.need-tag {
+  display: inline-block;
+  margin-top: 12px;
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .12em; text-transform: uppercase;
+  background: var(--forest-pale);
+  color: var(--forest-mid);
+  padding: 3px 8px; border-radius: 4px;
+}
+
+/* ─── EXCHANGE GRID ──────────────────────────────────────────────── */
+.exchange-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.ex-col {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-mid);
+}
+.ex-col.keeper { border-top: 3px solid var(--forest-lite); }
+.ex-col.accor   { border-top: 3px solid var(--gold); }
+.ex-header {
+  padding: 16px 22px 14px;
+  border-bottom: 1px solid var(--border);
+  background: var(--white);
+}
+.ex-col.keeper .ex-header { background: var(--forest); color: var(--paper); }
+.ex-col.keeper .ex-header span { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 14px; margin-bottom: 3px; color: var(--paper); }
+.ex-col.accor   .ex-header span { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 14px; margin-bottom: 3px; color: var(--ink); }
+.ex-col.keeper .ex-header { font-size: 11.5px; color: rgba(246,243,237,.6); }
+.ex-col.accor   .ex-header { font-size: 11.5px; color: var(--ink-mid); }
+.ex-items { padding: 18px 22px; background: var(--white); }
+.ex-item {
+  display: flex; gap: 10px;
+  font-size: 13px; color: var(--ink-mid); line-height: 1.6;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border);
+}
+.ex-item:last-child { border-bottom: none; padding-bottom: 0; }
+.ex-arrow { color: var(--forest-lite); font-weight: 700; flex-shrink: 0; margin-top: 1px; }
+.ex-col.accor .ex-arrow { color: var(--gold); }
+
+/* ─── METRICS GRID ───────────────────────────────────────────────── */
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.metric-card {
+  background: var(--white);
+  border: 1px solid var(--border-mid);
+  border-radius: 10px;
+  padding: 18px 20px;
+}
+.metric-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px; font-weight: 700;
+  color: var(--forest); margin-bottom: 7px;
+  text-transform: uppercase; letter-spacing: .04em;
+}
+.metric-body {
+  font-size: 12.5px; color: var(--ink-mid); line-height: 1.6;
+}
+
+/* ─── TIERS ──────────────────────────────────────────────────────── */
+.tiers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.tier-card {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-mid);
+}
+.tier-card.t1 .tier-header { background: var(--forest); }
+.tier-card.t2 .tier-header { background: var(--slate); }
+.tier-header {
+  padding: 20px 24px;
+}
+.tier-tag {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .14em; text-transform: uppercase;
+  color: rgba(246,243,237,.50); margin-bottom: 6px;
+}
+.tier-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 15px; font-weight: 600;
+  color: var(--paper); line-height: 1.2; margin-bottom: 4px;
+}
+.tier-budget {
+  font-size: 12px; color: rgba(246,243,237,.55); font-style: italic;
+}
+.tier-body {
+  background: var(--white);
+  padding: 20px 24px;
+  font-size: 13px; color: var(--ink-mid); line-height: 1.65;
+}
+.tier-price {
+  margin-top: 14px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px; font-weight: 600; color: var(--forest);
+}
+.tier-covers {
+  margin-top: 6px;
+  font-family: 'Inconsolata', monospace;
+  font-size: 10px; letter-spacing: .04em;
+  color: var(--ink-mid);
+}
+
+/* ─── ITALIC CLOSER ──────────────────────────────────────────────── */
+.italic-closer {
+  margin-top: 20px;
+  padding: 16px 22px;
+  background: var(--forest-pale);
+  border-left: 3px solid var(--forest-lite);
+  border-radius: 0 8px 8px 0;
+  font-size: 13.5px; color: var(--ink-mid);
+  line-height: 1.65; font-style: italic;
+}
+.italic-closer strong { color: var(--forest); font-style: normal; }
+
+/* ─── CLOSE PANEL ────────────────────────────────────────────────── */
+.close-panel {
+  background: var(--forest);
+  border-radius: 14px;
+  padding: 36px 40px;
+  margin: 52px 0;
+  position: relative; overflow: hidden;
+}
+.close-panel::before {
+  content: '';
+  position: absolute; top: 0; left: 0; right: 0; height: 3px;
+  background: linear-gradient(90deg, var(--gold), transparent);
+}
+.close-panel h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 22px; font-weight: 600;
+  color: var(--paper); margin-bottom: 14px;
+}
+.close-panel p {
+  font-size: 14px; color: rgba(246,243,237,.75);
+  line-height: 1.75; max-width: 680px;
+}
+.close-panel strong { color: var(--gold); font-weight: 500; }
+
+/* ─── FOOTER ─────────────────────────────────────────────────────── */
+.doc-footer {
+  background: var(--forest);
+  padding: 18px 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Inconsolata', monospace;
+  font-size: 10px; color: rgba(246,243,237,.38);
+  letter-spacing: .06em;
+}
+.doc-footer img { height: 22px; opacity: .55; }
+
+/* ─── ACCOR CONTEXT BAND ─────────────────────────────────────────── */
+.accor-context {
+  background: var(--white);
+  border: 1px solid var(--border-mid);
+  border-left: 4px solid var(--forest-mid);
+  border-radius: 0 10px 10px 0;
+  padding: 18px 24px;
+  margin-top: 20px;
+}
+.accor-context p {
+  font-size: 13px; color: var(--ink-mid); line-height: 1.7;
+}
+.accor-context strong { color: var(--ink-soft); }
+
+/* ─── INTELLIGENCE PANEL ─────────────────────────────────────────── */
+.intelligence-panel {
+  margin-top: 14px;
+  background: var(--forest);
+  border-radius: 10px;
+  padding: 22px 26px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+}
+.intelligence-icon {
+  font-size: 22px;
+  color: var(--gold);
+  flex-shrink: 0;
+  margin-top: 1px;
+  line-height: 1;
+}
+.intelligence-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px; font-weight: 700;
+  text-transform: uppercase; letter-spacing: .08em;
+  color: var(--gold);
+  margin-bottom: 6px;
+}
+.intelligence-body {
+  font-size: 13.5px; color: rgba(246,243,237,.80);
+  line-height: 1.65;
+}
+
+/* ─── TIMELINE ───────────────────────────────────────────────────── */
+.timeline {
+  position: relative;
+  padding-left: 28px;
+  margin-bottom: 24px;
+}
+.timeline::before {
+  content: '';
+  position: absolute; top: 6px; bottom: 6px; left: 6px;
+  width: 2px; background: var(--border-mid);
+}
+.tl-item {
+  position: relative;
+  padding-bottom: 22px;
+}
+.tl-item:last-child { padding-bottom: 0; }
+.tl-dot {
+  position: absolute; left: -25px; top: 4px;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--forest-lite);
+  border: 2px solid var(--paper);
+  box-shadow: 0 0 0 2px var(--forest-lite);
+}
+.tl-phase {
+  font-family: 'Inconsolata', monospace;
+  font-size: 9px; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--forest-mid); margin-bottom: 3px;
+}
+.tl-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px; font-weight: 600;
+  color: var(--ink-soft); margin-bottom: 5px;
+}
+.tl-body {
+  font-size: 12.5px; color: var(--ink-mid); line-height: 1.6;
+}
+
+@media (max-width: 720px) {
+  .compliance-band { padding: 14px 24px; }
+  .compliance-items { flex-direction: column; }
+  .wrap { padding: 0 24px; }
+  .cover { padding: 36px 24px 32px; }
+  .cred-band { padding: 12px 24px; flex-wrap: wrap; }
+  .internal-banner { padding: 9px 24px; }
+  .doc-footer { padding: 14px 24px; flex-direction: column; gap: 8px; text-align: center; }
+  .stats-row { grid-template-columns: 1fr 1fr; }
+  .pilot-grid, .learned-grid, .needs-grid, .exchange-grid, .metrics-grid, .tiers-grid { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+
+<!-- ══ INTERNAL BANNER ═══════════════════════════════════════════ -->
+<div class="internal-banner">
+  <div class="internal-tag">Internal — Accor SEA Sustainability Team</div>
+  <div class="internal-note">For internal circulation only · Not for external distribution · May 2026</div>
+</div>
+
+<!-- ══ COVER ═════════════════════════════════════════════════════ -->
+<div class="cover">
+  <div class="cover-ring r1"></div>
+  <div class="cover-ring r2"></div>
+
+  <div class="cover-top">
+    <div class="cover-logos">
+      <!-- Keeper wordmark SVG -->
+      <svg height="32" viewBox="0 0 110 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <text y="24" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="700" fill="#F6F3ED" letter-spacing="-0.5">keeper</text>
+        <circle cx="104" cy="10" r="5" fill="#4A9E78" opacity="0.9"/>
+      </svg>
+      <div class="logo-divider"></div>
+      <div class="cover-logo-label">Prepared for Accor SEA<br>Sustainability Leadership</div>
+    </div>
+    <div class="cover-meta">
+      <span class="cover-meta-tag">Phase 2 Partnership Brief</span>
+      <span class="cover-meta-sub">Accor Hotels · South-East Asia · 2026</span>
+      <span class="cover-meta-sub" style="display:block;margin-top:3px">Post-Pilot · Scale Proposal</span>
+    </div>
+  </div>
+  <div class="cover-inner">
+    <div class="cover-eyebrow">Internal Briefing Document</div>
+    <h1>Three pilots. Verified results.<br><em>Now it's time to build something together.</em></h1>
+    <div class="cover-quote">
+      <p>We've done the hard work of proving this works. Now we're asking Accor to help us build what the group needs — and in doing so, shape the standard for our industry.</p>
+      <cite>— Keeper, May 2026 · Prepared for the Accor SEA Sustainability Team</cite>
+    </div>
+  </div>
+</div>
+
+<!-- ══ CREDENTIALS BAND ═══════════════════════════════════════════ -->
+<div class="cred-band">
+  <div class="cred-badge">3 Pilots Complete</div>
+  <div class="cred-badge">Audit-Ready Data</div>
+  <div class="cred-badge">GRI / SASB / TCFD</div>
+  <div class="cred-text">
+    Keeper has run three pilots across mid-cycle asset diversion events — not full refurbishments.<br>
+    <strong>The methodology is proven. The data is real. The next step is building at Accor's scale.</strong>
+  </div>
+</div>
+
+
+<!-- ══ MAIN CONTENT ════════════════════════════════════════════════ -->
+<div class="wrap">
+
+  <!-- ── 01 WHERE WE ARE ── -->
+  <div class="section">
+    <div class="eyebrow">01 — Where We Are</div>
+    <h2 class="sh">Three pilots. Real hotels.<br><em>Results that stand up to scrutiny.</em></h2>
+    <div class="sh-rule"></div>
+
+    <div class="hero-panel">
+      <h3>70% of removed assets still have functional life — and we now have the data to prove what that's worth.</h3>
+      <p>Keeper has completed three live pilots across mid-cycle upgrade events — not large-scale refurbishments. In each case we onboarded the hotel, evaluated assets, matched to NGO and resale partners, coordinated logistics, and produced <strong>disclosure-grade ESG data as a byproduct of normal operations</strong>. Every asset diverted. Every kilogram documented. Every social impact recipient recorded.</p>
+    </div>
+
+    <div class="stats-row">
+      <div class="stat-card">
+        <div class="stat-num">8,006</div>
+        <div class="stat-label">Items Diverted Across 3 Pilots</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">12.8t</div>
+        <div class="stat-label">CO₂e Avoided</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">3,140+</div>
+        <div class="stat-label">People Supported</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Diverted at Point of Disposal</div>
+      </div>
+    </div>
+    <p class="stats-footnote">Across 3 mid-cycle upgrades · DEFRA 2023 · GHG Protocol Scope 3 Cat. 5 · Audit-ready · GRI/SASB/TCFD-aligned</p>
+  </div>
+
+  <!-- ── 02 WHAT THE PILOTS TOLD US ── -->
+  <div class="section">
+    <div class="eyebrow">02 — What the Pilots Told Us</div>
+    <h2 class="sh">The model works. <em>What comes next requires a partner.</em></h2>
+    <div class="sh-rule"></div>
+
+    <div class="pilot-grid">
+      <div class="pilot-card">
+        <div class="pilot-num">01</div>
+        <div class="pilot-title">Two ways in. Zero barriers.</div>
+        <div class="pilot-body">
+          <div class="upload-option">
+            <div class="upload-option-label">Option 1 — The Tool</div>
+            Log assets as they become available. Quick, simple, requires no training — and staff can see the impact of every item they submit in real time.
+          </div>
+          <div class="upload-option">
+            <div class="upload-option-label">Option 2 — Upload What You Have</div>
+            Drop an existing Excel or CSV file straight into the platform. No new process. Keeper takes it from there — matching, logistics, ESG data. <strong>Less work. More done.</strong>
+          </div>
+        </div>
+      </div>
+      <div class="pilot-card">
+        <div class="pilot-num">02</div>
+        <div class="pilot-title">The data gap is real — and reportable</div>
+        <div class="pilot-body">In every pilot, <strong>no structured data existed</strong> for end-of-use asset events at property or group level. Keeper originated the first audit-ready sustainability records these properties had ever produced — covering diversion volumes, emissions avoided, financial value recovered, and social impact delivered. Beyond diversion and donation, this creates a new layer of operational intelligence — helping hotels and groups better understand asset lifecycles, recovery potential, waste patterns, and circular value opportunities across the portfolio.</div>
+      </div>
+      <div class="pilot-card">
+        <div class="pilot-num">03</div>
+        <div class="pilot-title">The best outcomes come from building with Accor — not for them.</div>
+        <div class="pilot-body">The pilots made clear that Keeper's effectiveness at scale depends on understanding what Accor actually needs — the operational realities, the reporting requirements, the limitations, and the outcomes that matter most to the group. That clarity only comes through active collaboration. The ecosystem of partners, suppliers, and communities Accor already works with and supports is one example of what that collaboration unlocks — but the principle runs through everything: <strong>the more Accor's insight shapes what we build, the stronger and more systemic the change.</strong></div>
+      </div>
+    </div>
+
+    <div class="learned-grid">
+      <div class="learned-card">
+        <div class="learned-head"><span class="learned-icon">📊</span> Reporting alignment is a genuine unlock</div>
+        <div class="learned-body">Hotels and groups are increasingly required to report Scope 3 emissions across the full asset lifecycle. Keeper is the only tool that generates this data at the point of disposal — not retrospectively estimated.</div>
+      </div>
+      <div class="learned-card">
+        <div class="learned-head"><span class="learned-icon">🤝</span> Group-level buy-in accelerates everything</div>
+        <div class="learned-body">Pilots with group sustainability backing moved faster, produced cleaner data, and created stronger internal case studies. A group-level partnership with Accor transforms individual hotel pilots into a portfolio-wide standard.</div>
+      </div>
+      <div class="learned-card">
+        <div class="learned-head"><span class="learned-icon">🌏</span> Indonesia, Thailand &amp; Vietnam are distinct markets</div>
+        <div class="learned-body">Waste infrastructure, NGO density, regulatory direction, and Accor's own portfolio footprint vary meaningfully across the three focus markets. Keeper can build and manage the hotel process around these regional differences — working with local ecosystem insights, opportunities, and constraints to ensure the approach is effective in each context.</div>
+      </div>
+      <div class="learned-card">
+        <div class="learned-head"><span class="learned-icon">⚙️</span> Custom integrations matter at scale</div>
+        <div class="learned-body">At 5+ hotels, the question shifts from "does it work" to "does it integrate." Property management systems, procurement workflows, and sustainability reporting frameworks need to connect. That's co-development work — and Accor's input is essential.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 03 THE OFFER ── -->
+  <div class="section">
+    <div class="eyebrow">03 — What Keeper Is Offering</div>
+    <h2 class="sh">Free access for Accor hotels. <em>In exchange for building together.</em></h2>
+    <div class="sh-rule"></div>
+
+    <div class="offer-panel">
+      <p>Keeper will provide <strong>free platform access to 3 additional participating Accor properties</strong> for the next phase — hotel onboarding, asset evaluation, redirection matching, logistics coordination, per-hotel impact dashboards, and disclosure-grade reporting — entirely at Keeper's cost. <strong>What we are asking in return:</strong> Accor's active involvement in shaping what Keeper needs to become at your scale — building the integrations, workflows, and reporting structures that serve the group's specific sustainability objectives.</p>
+    </div>
+
+    <div class="accor-context">
+      <p>This is not a vendor relationship. This is a co-development arrangement. <strong>Accor has reporting requirements, internal systems, and strategic priorities that Keeper does not yet fully serve at group level.</strong> We want to build those capabilities — with you, not for you. In exchange, the hotels get the tool at no cost and Keeper gets the intelligence to build something genuinely useful for one of hospitality's largest sustainability programmes.</p>
+    </div>
+  </div>
+
+  <!-- ── 04 WHAT WE ARE ASKING ACCOR TO HELP BUILD ── -->
+  <div class="section">
+    <div class="eyebrow">04 — What We Need Accor's Input To Build</div>
+    <h2 class="sh">Four things to build together. <em>Accor's knowledge makes them possible.</em></h2>
+    <div class="sh-rule"></div>
+
+    <div class="needs-grid">
+      <div class="need-card">
+        <div class="need-title">Group Reporting Integration</div>
+        <div class="need-body">Accor's reporting commitments span SBTi-verified carbon targets, GSTC certification criteria, EU extra-financial disclosure standards, and HARP supply chain accountability — alongside RiiSE, CSRD exposure, and S&P Global inputs. <strong>Keeper's data needs to flow into this existing stack without manual reprocessing.</strong> Help us map the exact fields, formats, and submission cadences required — so the data Keeper generates becomes an immediate asset across the frameworks Accor already reports to.</div>
+        <div class="need-tag">Co-development priority</div>
+      </div>
+      <div class="need-card">
+        <div class="need-title">PMS & Procurement Workflow Hooks</div>
+        <div class="need-body">At scale, asset disposal events need to be triggered and tracked through existing property management and procurement workflows — not managed in parallel. <strong>We need Accor's technical and operations teams to define those integration points</strong> so the tool fits the way your hotels actually work.</div>
+        <div class="need-tag">Technical co-development</div>
+      </div>
+      <div class="need-card">
+        <div class="need-title">Indonesia, Thailand &amp; Vietnam Partner Network</div>
+        <div class="need-body">The social impact and financial recovery value of Keeper depends entirely on the quality of the downstream partner network — NGOs, social enterprises, resellers, and certified recyclers. In these three markets, <strong>Accor's existing community and supplier relationships are an asset we want to honour and include.</strong> A shared approach to network-building across Bali, Bangkok, and Ho Chi Minh City creates durable value for both organisations — and ensures we honour the relationships and opportunities that Accor's teams have already invested in.</div>
+        <div class="need-tag">Partnership & networks</div>
+      </div>
+      <div class="need-card">
+        <div class="need-title">KPI Definition & Governance</div>
+        <div class="need-body">What does success look like from Accor's perspective — at property level and group level? <strong>Keeper needs Accor's sustainability team to define the specific outcomes, thresholds, and governance requirements</strong> that would make this a funded and formally supported programme rather than a pilot. That definition shapes everything we build.</div>
+        <div class="need-tag">Strategic alignment</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 05 THE EXCHANGE ── -->
+  <div class="section">
+    <div class="eyebrow">05 — The Exchange</div>
+    <h2 class="sh">What each party <em>brings to the table</em></h2>
+    <div class="sh-rule"></div>
+
+    <div class="exchange-grid">
+      <div class="ex-col keeper">
+        <div class="ex-header">
+          <span>Keeper Delivers</span>
+          All at zero cost to participating hotels
+        </div>
+        <div class="ex-items">
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Full hotel onboarding</strong> — asset upload tool, redirection proposals, NGO / reseller / recycler matching, and logistics planning across all participating properties.</span>
+          </div>
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Audit-grade ESG data</strong> — GRI/SASB/TCFD-aligned reporting, Scope 3 Category 5 methodology, ready for disclosure and S&P Global inputs.</span>
+          </div>
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Per-hotel impact reports</strong> — detailed diversion, CO₂e, financial recovery, and social impact documentation per property.</span>
+          </div>
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Accor group dashboard</strong> — consolidated portfolio view across all participating hotels with quarterly group reporting.</span>
+          </div>
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Co-development roadmap</strong> — dedicated resource to build integrations and features specified through the partnership.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ex-col accor">
+        <div class="ex-header">
+          <span>Accor Contributes</span>
+          Access, intelligence, and commitment — not budget
+        </div>
+        <div class="ex-items">
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Participating hotel access</strong> — confirmed properties across Indonesia, Thailand, and Vietnam to capture regional variation in asset flows, partner availability, and local regulatory context.</span>
+          </div>
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Sustainability team involvement</strong> — working sessions to define reporting requirements, KPIs, and governance structures for group-level integration.</span>
+          </div>
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Technical access</strong> — introductions to internal systems and IT stakeholders to scope PMS and procurement integration requirements.</span>
+          </div>
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Community and supplier introductions</strong> — warm connections to NGO and social enterprise partners within Accor's existing networks across Indonesia, Thailand, and Vietnam. This enables stronger alignment across existing partnerships, creating increased impact opportunities for both organisations.</span>
+          </div>
+          <div class="ex-item">
+            <span class="ex-arrow">›</span>
+            <span><strong>Commitment signal</strong> — a clear statement that if co-development delivers the agreed outcomes, Accor will support a funded roll-out conversation.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 06 SUCCESS METRICS ── -->
+  <div class="section">
+    <div class="eyebrow">06 — What Success Looks Like</div>
+    <h2 class="sh">Outcomes that matter <em>at both levels</em></h2>
+    <div class="sh-rule"></div>
+
+    <div class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-label">Diversion Rate</div>
+        <div class="metric-body">Total assets diverted from landfill as a % of eligible disposed items, documented per property and in aggregate.</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">CO₂e Avoided</div>
+        <div class="metric-body">Scope 3 Cat. 5 emissions avoided, calculated to DEFRA / GHG Protocol methodology, audit-ready and disclosure-grade.</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Financial Value Recovered</div>
+        <div class="metric-body">Revenue and donation value documented per asset category — building the business case for ongoing operations investment.</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Social Impact Verified</div>
+        <div class="metric-body">Downstream beneficiaries, organisations, and communities supported — documented with verified partner data, not estimates.</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Reporting Stack Integration</div>
+        <div class="metric-body">Keeper data flowing into Accor's existing sustainability reporting framework without manual reprocessing — defined, tested, signed off.</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-label">Group-Level Disclosure Report</div>
+        <div class="metric-body">All metrics consolidated into a single disclosure-ready output — aligned to Accor's RiiSE reporting, GRI/SASB, and CSRD exposure.</div>
+      </div>
+    </div>
+
+    <div class="italic-closer">
+      For Accor, this phase represents <strong>the first time end-of-use asset diversion is measured, reported, and audit-ready at group level across Indonesia, Thailand, and Vietnam</strong> — establishing both a baseline for future disclosure requirements and a leadership position in circular economy practice across three of the region's most strategically important hotel markets.
+    </div>
+
+    <div class="intelligence-panel">
+      <div class="intelligence-icon">◈</div>
+      <div class="intelligence-body">
+        <div class="intelligence-title">Beyond diversion and donation</div>
+        Keeper creates a new layer of operational intelligence — helping Accor better understand asset lifecycles, recovery potential, waste patterns, and circular value opportunities across its portfolio.
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 07 PROPOSED TIMELINE ── -->
+  <div class="section">
+    <div class="eyebrow">07 — Proposed Timeline</div>
+    <h2 class="sh">A structured path <em>from agreement to scale</em></h2>
+    <div class="sh-rule"></div>
+
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-phase">Month 1–2</div>
+        <div class="tl-title">Co-Development Scoping</div>
+        <div class="tl-body">Working sessions with Accor sustainability, operations, and technical teams to define reporting requirements, identify participating hotels, map integration points, and agree KPIs that trigger a funded Phase 3 conversation.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-phase">Month 2–5</div>
+        <div class="tl-title">Live Hotel Rollout — Free Access</div>
+        <div class="tl-body">Keeper onboards participating hotels at no cost. Asset events captured, partners matched, logistics coordinated. Data flowing. Reporting aligned to Accor's disclosure framework as integrations are built in parallel.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-phase">Month 5–6</div>
+        <div class="tl-title">Review, Close-Out & Commercial Framework</div>
+        <div class="tl-body">Full impact review with group-level report. KPI assessment against agreed success criteria. Commercial framework for Phase 3 roll-out shaped around Accor's priorities — both at property level and group level.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot"></div>
+        <div class="tl-phase">Phase 3</div>
+        <div class="tl-title">Portfolio Rollout — Indonesia, Thailand, Vietnam &amp; Beyond</div>
+        <div class="tl-body">A funded, scalable programme across Accor's portfolio in Indonesia, Thailand, and Vietnam — built on a methodology co-developed with the group, reporting that integrates with existing disclosure requirements, and a partner network anchored in the communities where Accor operates across the region.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── 08 COMMERCIAL FRAMEWORK ── -->
+  <div class="section">
+    <div class="eyebrow">08 — Indicative Phase 3 Commercial Framework</div>
+    <h2 class="sh">A two-tier model — <em>designed around where Accor's value sits</em></h2>
+    <div class="sh-rule"></div>
+
+    <div class="tiers-grid">
+      <div class="tier-card t1">
+        <div class="tier-header">
+          <div class="tier-tag">Tier 1 — Property Level</div>
+          <div class="tier-title">Hotel Operations / Marketing / HR Budget</div>
+          <div class="tier-budget">The operational value case</div>
+        </div>
+        <div class="tier-body">
+          Each property pays for the service that replaces an existing cost: waste disposal fees, staff time on ad-hoc logistics, and lost asset recovery. Keeper's tool takes minutes per upload, surfaces value potential, and generates a full year of auditable ESG data as a byproduct of normal operations.
+          <div class="tier-price">From USD 180 / hotel / month (indicative)</div>
+          <div class="tier-covers">Covers: asset upload tool · redirection matching · approval workflows · local partner network · hotel impact dashboard · impact marketing material</div>
+        </div>
+      </div>
+
+      <div class="tier-card t2">
+        <div class="tier-header">
+          <div class="tier-tag">Tier 2 — Group Level</div>
+          <div class="tier-title">Sustainability / Finance Budget</div>
+          <div class="tier-budget">The reporting and intelligence value case</div>
+        </div>
+        <div class="tier-body">
+          The Group pays for consolidated, disclosure-ready data across the portfolio — CO₂e, weight diverted, social impact, asset intelligence — aligned to GRI/SASB/TCFD, RiiSE, and CSRD exposure. This data does not currently exist anywhere in Accor's SEA reporting. Keeper originates it.
+          <div class="tier-price">Pricing scaled to portfolio size — discussed at Phase 3</div>
+          <div class="tier-covers">Covers: consolidated portfolio dashboard · quarterly Group impact reports · GRI/SASB/TCFD audit pack · CSRD-aligned data pack · procurement intelligence</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /wrap -->
+
+<!-- ══ CLOSE PANEL ═════════════════════════════════════════════════ -->
+<div class="wrap">
+  <div class="close-panel">
+    <div class="eyebrow gold">09 — The Ask</div>
+    <h3>Accor's involvement shapes what this becomes.</h3>
+    <p>Keeper has proven the model works. What we're asking now is for Accor to help us build the version that works for you — your systems, your reporting requirements, your communities, your scale. <strong>No budget required from the hotels. No volume obligation from the group.</strong> What we need is your active participation in scoping and building — and a clear signal that if the outcomes deliver, Accor will support a funded rollout. This is the opportunity to co-develop the circular asset standard for the hotel industry — and for Accor to lead it.</p>
+  </div>
+</div>
+
+<!-- ══ FOOTER ══════════════════════════════════════════════════════ -->
+<div class="doc-footer">
+  <svg height="22" viewBox="0 0 90 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <text y="17" font-family="'Plus Jakarta Sans', sans-serif" font-size="16" font-weight="700" fill="rgba(246,243,237,0.55)" letter-spacing="-0.3">keeper</text>
+    <circle cx="86" cy="7" r="4" fill="#4A9E78" opacity="0.5"/>
+  </svg>
+  <span>keeper.green &nbsp;·&nbsp; hello@keeper.green</span>
+  <span>© 2026 Keeper. Internal document — Accor SEA</span>
+</div>
+
+</body>
+</html>
